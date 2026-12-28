@@ -137,7 +137,7 @@ jobs:
       - name: upload coverage to Codecov
         # Only the floor run on Linux uploads; otherwise the matrix double-counts.
         if: matrix.go-version == needs.go-version.outputs.floor && matrix.os == 'ubuntu-latest'
-        uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
+        uses: codecov/codecov-action@84b928902c8a96b3233d9019a0c1384c2a593d32 # v7.2.0
         with:
           token: ${{ secrets.CODECOV_TOKEN }}
           files: ./coverage/unit.out
@@ -146,7 +146,7 @@ jobs:
       - name: upload dsl coverage to Codecov
         # Only the floor run on Linux uploads; otherwise the matrix double-counts.
         if: matrix.go-version == needs.go-version.outputs.floor && matrix.os == 'ubuntu-latest'
-        uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
+        uses: codecov/codecov-action@84b928902c8a96b3233d9019a0c1384c2a593d32 # v7.2.0
         with:
           token: ${{ secrets.CODECOV_TOKEN }}
           files: ./dsl/coverage.out
